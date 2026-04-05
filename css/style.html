@@ -1,0 +1,130 @@
+/* GENERAL */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: black;
+    color: white;
+}
+
+/* FANCY FONT */
+.logo-font,
+.header-logo,
+.nav-main,
+.main-title,
+.sub-title {
+    font-family: 'Orbitron', sans-serif;
+}
+
+/* NAVBAR */
+.nav-bar {
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(10px);
+    position: fixed;
+}
+
+.nav-bar::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #00a2ff,
+        #ffffff,
+        #00a2ff,
+        transparent
+    );
+    opacity: 0.6;
+}
+
+/* HEADER LOGO */
+.nav-main {
+    font-size: 1.4rem;
+    font-weight: 900;
+    letter-spacing: 0.3em;
+    background: linear-gradient(90deg, #ffffff, #bfbfbf, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nav-sub {
+    font-size: 0.7rem;
+    letter-spacing: 0.4em;
+    color: #9ca3af;
+}
+
+/* HERO TITLE */
+.main-title {
+    font-size: clamp(5rem, 12vw, 10rem);
+    font-weight: 900;
+    letter-spacing: 0.25em;
+    line-height: 1;
+    transition: all 0.4s ease;
+}
+
+.sub-title {
+    font-size: clamp(2rem, 5vw, 4rem);
+    letter-spacing: 0.45em;
+    color: #9ca3af;
+    transition: all 0.4s ease;
+}
+
+/* HOVER EFFECT */
+.hero-title:hover .main-title {
+    color: transparent;
+    -webkit-text-stroke: 2px white;
+    transform: scale(1.05);
+}
+
+.hero-title:hover .sub-title {
+    color: transparent;
+    -webkit-text-stroke: 1px #9ca3af;
+    transform: scale(1.05);
+}
+
+/* OVERLAY */
+.overlay {
+    background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.7),
+        rgba(0,0,0,0.4),
+        rgba(0,0,0,0.8)
+    );
+    backdrop-filter: blur(4px);
+}
+
+/* VIDEO EFFECT */
+video {
+    animation: slowZoom 20s ease-in-out infinite alternate;
+}
+
+@keyframes slowZoom {
+    from { transform: scale(1); }
+    to { transform: scale(1.1); }
+}
+
+/* ABOUT SECTION */
+#about h3 {
+    font-weight: 900;
+}
+
+#about p {
+    font-size: 1.25rem;
+    line-height: 1.8rem;
+    color: #d1d5db;
+    margin-bottom: 2rem;
+}
+
+#about .grid img {
+    transition: transform 0.3s ease;
+}
+
+#about .grid img:hover {
+    transform: scale(1.05);
+}

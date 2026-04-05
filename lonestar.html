@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lonestar Motorwerks</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="text-white">
+
+  <!-- NAVBAR -->
+  <nav class="nav-bar fixed top-0 w-full flex justify-between items-center px-10 py-5 z-50">
+
+    <div class="flex flex-col leading-tight header-logo">
+      <span class="nav-main">LONESTAR</span>
+      <span class="nav-sub">MOTORWERKS</span>
+    </div>
+
+    <div class="flex space-x-6 text-sm font-medium">
+      <a href="#home" class="hover:text-gray-300 transition">Home</a>
+      <a href="#about" class="hover:text-gray-300 transition">About</a>
+      <a href="#contact" class="hover:text-gray-300 transition">Contact</a>
+    </div>
+
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="relative min-h-screen flex items-center justify-center px-6 overflow-hidden">
+
+    <video autoplay muted loop playsinline class="absolute top-0 left-0 w-full h-full object-cover">
+      <source src="images/random3.mp4" type="video/mp4">
+    </video>
+
+    <div class="absolute top-0 left-0 w-full h-full overlay"></div>
+
+    <div class="relative z-10 text-center">
+
+      <div class="logo-font hero-title mb-6">
+        <h1 class="main-title">LONESTAR</h1>
+        <h2 class="sub-title">MOTORWERKS</h2>
+      </div>
+
+      <p class="text-xl text-gray-300">
+        BMW Specialists in San Antonio, Texas<br>
+        <a href="tel:12107926240" class="hover:text-white">(210) 792-6240</a>
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="min-h-screen bg-black flex flex-col items-center justify-center px-6 py-20">
+
+    <div class="text-center max-w-3xl mb-12">
+      <h3 class="text-5xl font-extrabold mb-6 tracking-tight">About Us</h3>
+      <p class="text-gray-300 text-xl leading-relaxed">
+        Lonestar Motorwerks delivers dealership-level BMW service without the dealership experience.
+        From diagnostics to performance builds, every car is handled with precision and expertise.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-6xl w-full">
+      <img src="images/image1.png" class="rounded-xl object-cover h-48 w-full">
+      <img src="images/image3.png" class="rounded-xl object-cover h-48 w-full">
+      <img src="images/image6.png" class="rounded-xl object-cover h-48 w-full">
+      <img src="images/image11.png" class="rounded-xl object-cover h-48 w-full">
+      <img src="images/image1.png" class="rounded-xl object-cover h-48 w-full">
+      <img src="images/image3.png" class="rounded-xl object-cover h-48 w-full">
+      <img src="images/image6.png" class="rounded-xl object-cover h-48 w-full">
+      <img src="images/image11.png" class="rounded-xl object-cover h-48 w-full">
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="min-h-screen flex items-center justify-center px-6 bg-cover bg-center" style="background-image: url('images/under.jpg');">
+    <div class="bg-gray-900/90 p-12 rounded-3xl text-center shadow-2xl">
+      <h3 class="text-4xl mb-6">Contact</h3>
+      <p class="text-gray-400">San Antonio, Texas</p>
+      <p class="text-gray-400">
+        <a href="tel:12107926240" class="hover:text-white">(210) 792-6240</a>
+      </p>
+      <p class="text-gray-400">
+        <a href="mailto:lonestarmotorwerks@gmail.com" class="hover:text-white">
+          lonestarmotorwerks@gmail.com
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-black border-t border-white/10 text-gray-400 py-12 px-6">
+
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10">
+
+      <div>
+        <h4 class="text-white text-lg font-semibold mb-4">Lonestar Motorwerks</h4>
+        <p class="text-sm">
+          BMW performance, diagnostics, and service specialists in San Antonio, Texas.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-white text-lg font-semibold mb-4">Navigation</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#home" class="hover:text-white">Home</a></li>
+          <li><a href="#about" class="hover:text-white">About</a></li>
+          <li><a href="#contact" class="hover:text-white">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-white text-lg font-semibold mb-4">Contact</h4>
+        <p class="text-sm">San Antonio, TX</p>
+        <p class="text-sm mt-2">
+          <a href="tel:12107926240" class="hover:text-white">(210) 792-6240</a>
+        </p>
+        <p class="text-sm mt-2">
+          <a href="mailto:lonestarmotorwerks@gmail.com" class="hover:text-white">
+            lonestarmotorwerks@gmail.com
+          </a>
+        </p>
+      </div>
+
+    </div>
+
+    <div class="text-center text-xs text-gray-600 mt-10">
+      © 2026 Lonestar Motorwerks. All rights reserved.
+    </div>
+
+  </footer>
+
+</body>
+</html>
